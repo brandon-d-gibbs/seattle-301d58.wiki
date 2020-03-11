@@ -1,0 +1,5 @@
+**The Call Stack**
+
+Oh boy, doesn't that sound daunting, even ominous? It's not as scary as you might think. 
+
+The call stack is essentially the order in which things will run and execute when things are initiated. A user browses to a website...call stack initiated. You begin with a request to the server, the server checks for files either in its file structure or a database, or sends a request off to an API if necessary. Functions run in order, call backs hit and do what they were asked to do. Promises return information when they get it back, because they promised, right? Then when all the requested information has been gathered and there is nothing left to do, things are sent back to the clients browser, and displayed, emptying the call stack. ... Until they click on that next button. :P
