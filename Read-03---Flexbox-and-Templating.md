@@ -1,0 +1,9 @@
+**Flexbox**
+Flexbox is a wonderful tool that CSS3 has implemented to allow us to pretty much abandon the use of floats and all the headaches that come along with it. With Flexbox, we can utlizes a set of built in properties that allow us to easily set the layout of our page, elements, and the children within those parent elements. By simply setting a containing element's display to flex, we unlock a wonderful world of positioning, ordering, sizing, and more. It really is pretty close to the thing we have been asking CSS for for years. It is not perfect, and can give us some unexpected behavior...and just when you think you have it figured out, you're left looking at the documentation wondering why it didn't work. But, if you can separate what properties affect parent elements and the content within vs the properties that affect an element directly and the difference between them / when to use them, you've found CSS gold.
+
+**Handlebars**
+When you first see Handlebars, don't be surprised to feel a little bit like you did when you first saw a rabbit being pulled out a hat. But, not to ruin the magic, it's good for the front end, but there are far better tools that accomplish the same thing and more that are available now.
+
+With that said, Handlebars does solve that once super pesky issue of "Why am I having to type or copy the SAME html elements over to multiple pages!" and "But I want to dynamically render HTML with dynamic content, but I want an easy way to just tell the HTML one structure to put it all in. 
+
+Well, enter our entry level magician, Handlebars. With the connection of a CDN and a template slapped into your header (to fit the structure you want)...and you have a template that will dynamically render content as many times as you dictate in your JS side. It's kinda neat to see, but it's not making the statue of liberty vanish or seeing any of Ron's mind-blowing card tricks.
