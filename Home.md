@@ -1,1 +1,1 @@
-Welcome to the seattle-301d58 wiki!
+Welcome to my interpretation of what I just read. **0_o** Enjoy.
